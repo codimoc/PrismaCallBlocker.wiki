@@ -8,3 +8,7 @@ A filter is assembled by combining two rules and one action: a calendar rule to 
 when the filter is active, a filter rule to define the numbers and patterns against which
 the incoming call is matched and an action to be performed when the filter is active and
 there is a match.
+
+### Navigation
+* Back to [Home](Home)
+* [Help](Help)
