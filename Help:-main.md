@@ -1,8 +1,8 @@
 ## Description
 This app blocks or reacts to unwanted calls on a rule-based logic. The main-home
 activity controls the turning on and off of a background service that listens to incoming calls.
-This service is _sticky_ and survives crashes and reboots of the system
-.
+This service is _sticky_ and survives crashes and reboots of the system.
+
 When an incoming call is detected, the service loops through the list of active **filters**,
 and for each filter, if there is a match, an action is performed, like dropping the call,
 logging the event or sending a warning Toast message. Hence central to this design is the definition of
