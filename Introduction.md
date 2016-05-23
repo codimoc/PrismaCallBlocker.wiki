@@ -9,6 +9,8 @@ when the filter is active, a filter rule to define the numbers and patterns agai
 the incoming call is matched and an action to be performed when the filter is active and
 there is a match.
 
+![Icon](https://github.com/ConteDiMonteCristo/PrismaCallBlocker/blob/master/app/src/main/res/mipmap-xhdpi/police_launcher.png)
+
 ### Navigation
 * Back to [Home](Home)
 * [Help](Help)
