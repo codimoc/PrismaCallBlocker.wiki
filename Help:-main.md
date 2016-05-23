@@ -5,7 +5,7 @@ This service is _sticky_ and survives crashes and reboots of the system.
 
 When an incoming call is detected, the service loops through the list of active **filters**,
 and for each filter, if there is a match, an action is performed, like dropping the call,
-logging the event or sending a warning Toast message. Hence central to this design is the definition of
+logging the event or sending a warning toast message. Hence central to this design is the definition of
 a **filter** object.
 
 A **filter** is assembled by combining two rules and one action objects: a **calendar rule** to define
@@ -13,6 +13,7 @@ when the filter is active, a **filter rule** to define the numbers and patterns 
 the incoming call is matched and an **action** to be performed when the filter is active and
 there is a match.
 
+## Functionality
 Filters can be created and edited (changed and deleted) using the "**Show active filters**" in the menu
 drop-down inside the action bar. This functionality allows to create a new filter or to modify an
 existing one. **Calendar rules** and **filter rules** can be created independently and then
@@ -20,7 +21,6 @@ assembled into a filter or can be created directly when creating the filter. It 
 that all filters shown by the action "**Show active filters**" will be used by the service when an
 incoming call is detected.
 
-## Functionality
 Here is a list of all menu items available from the drop-down menu:
 * **Show active filters**, to create and edit active filters; This is a main entry point in the use of this app.
 * **Show latest service runs**, this is a brief summary of recent service runs, where a run is defined as the period
