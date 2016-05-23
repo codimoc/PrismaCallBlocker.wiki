@@ -13,6 +13,7 @@ when the filter is active, a **filter rule** to define the numbers and patterns 
 the incoming call is matched and an **action** to be performed when the filter is active and
 there is a match.
 
+
 ## Functionality
 Filters can be created and edited (changed and deleted) using the "**Show active filters**" in the menu
 drop-down inside the action bar. This functionality allows to create a new filter or to modify an
