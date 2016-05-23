@@ -35,3 +35,7 @@ Once the service is running, the main activity's page also shows a brief statist
 number of calls received and triggered events, _i.e._ when the filter reacted by performing an action, since service start.
 These statistics are displayed on top of two buttons that allow to navigate directly to the relevant logs: the latest
 calls received and latest calls that triggered an action, respectively.
+
+##Navigation
+* Back to [Home](Home)
+* App [description](Introduction)
