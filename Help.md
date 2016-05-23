@@ -23,7 +23,7 @@ that all filters shown by the action "**Show active filters**" will be used by t
 incoming call is detected.
 
 Here is a list of all menu items available from the drop-down menu:
-* **Show active filters**, to create and edit active filters; This is a main entry point in the use of this app.
+* [Show active filters](Show_active_filters), to create and edit active filters; This is a main entry point in the use of this app.
 * **Show latest service runs**, this is a brief summary of recent service runs, where a run is defined as the period
 between two consecutive service-start and service-stop events,
 * **Show latest calls received**, a log of the incoming calls most recently received.
