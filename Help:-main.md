@@ -1,15 +1,18 @@
 ## Description
 This app blocks or reacts to unwanted calls on a rule-based logic. The main-home
 activity controls the turning on and off of a background service that listens to incoming calls.
-This service is _sticky_ and survives crashes and reboots of the system.
+This service is _sticky_ and survives crashes and reboots of the system
+.
 When an incoming call is detected, the service loops through the list of active **filters**,
 and for each filter, if there is a match, an action is performed, like dropping the call,
 logging the event or sending a warning Toast message. Hence central to this design is the definition of
 a **filter** object.
+
 A **filter** is assembled by combining two rules and one action objects: a **calendar rule** to define
 when the filter is active, a **filter rule** to define the numbers and patterns against which
 the incoming call is matched and an **action** to be performed when the filter is active and
 there is a match.
+
 Filters can be created and edited (changed and deleted) using the "**Show active filters**" in the menu
 drop-down inside the action bar. This functionality allows to create a new filter or to modify an
 existing one. **Calendar rules** and **filter rules** can be created independently and then
