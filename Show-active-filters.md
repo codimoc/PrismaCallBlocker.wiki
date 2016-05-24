@@ -26,3 +26,8 @@ Once in edit or create mode, one can use the menu items in the action bar to per
 * **Pick an available action** to be performed,
 * **Edit the** currently selected **calendar rule**,
 * **Edit the** currently selected **filter rule**.
+
+### Navigation
+* Back to [Home](Home)
+* Back to main [Help](Help)
+* App [description](Introduction)
