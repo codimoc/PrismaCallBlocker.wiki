@@ -2,5 +2,7 @@ If you want to join a new open source project, right from the start, this is you
 
 **Prisma Call Blocker** is a new call blocking app for Android. In the first version (1.1), now out on _Google Play_ and on _GitHub_, you will find all the basic functionality that you would expect in similar apps, like management of number patterns, calendar rules, actions to be performed and filters. 
 
-But there is much more to come and that we can do together to make this utility the **number one** call blocking Android app around. 
-Here is a cursory and incomplete list of new functionality and improvement I would like for
+There is much more to come and we can work together to make this utility the **number one** call blocking utility around. 
+Here is a cursory and incomplete list of new functionality and improvements I would like for future versions:
+* Extend the set*  of **actions** available to react to an unwanted incoming call. Newer versions of the Android SDK have introduced more and more security restrictions on what a third party app can do, and the telephony services have been strongly affected. This utility needs a robust arsenal of actions for dropping calls, forwarding to an answering machine, playing a sound or else, that work across different versions and handsets.
+  
