@@ -1,4 +1,4 @@
-**Protected apps**
+**Protected apps - Service killed when screen is shut**
 
 **Q**: The service is killed on my Huawei phone. How should I keep the service running all the time?
 
