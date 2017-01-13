@@ -1,0 +1,9 @@
+## Changes in version 1.2
+* Enforce compatibility with API 23 (Marshmallow)
+* Rules can be exported to file (binary serialization) and imported/merged into a different installation
+* The call detecting service now runs in the foreground
+* Some  devices, like Huawei devices, regularly kill apps when the screen goes off. To prevent the service
+to be killed, there is an alert dialog for putting PrismaCallBlocker in the white list (protected app)
+* Link to FAQ web page
+* Added an editor for the number patterns in the filter rule
+* The number patterns are now listed in alphabetical (numerical) order
