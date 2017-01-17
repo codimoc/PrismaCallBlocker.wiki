@@ -8,3 +8,4 @@ to be killed, there is an alert dialog for putting PrismaCallBlocker in the whit
 * Added an editor for the number patterns in the filter rule
 * The number patterns are now listed in alphabetical (numerical) order
 * When modifying the number patterns in a new filter rule, the rule is now automatically saved when navigating back from it
+* Fixed a few bugs
