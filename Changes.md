@@ -11,4 +11,8 @@ to be killed, there is an alert dialog for putting PrismaCallBlocker in the whit
 * Fixed a few bugs
 
 ## Changes in version 1.2.1
-* Fixed bug 
+* Fixed NullPointerException from crashes report
+
+## Changes in version 1.2.2
+* restricted Android max version to 7.1 while fixing issues with Android 8.0
+ 
