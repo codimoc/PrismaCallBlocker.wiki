@@ -1,3 +1,9 @@
+## Changes in version 1.2.2
+* restricted Android max version to 7.1 while fixing issues with Android 8.0
+ 
+## Changes in version 1.2.1
+* Fixed NullPointerException from crashes report
+
 ## Changes in version 1.2
 * Enforce compatibility with API 23 (Marshmallow)
 * Rules can be exported to file (binary serialization) and imported/merged into a different installation
@@ -9,10 +15,3 @@ to be killed, there is an alert dialog for putting PrismaCallBlocker in the whit
 * The number patterns are now listed in alphabetical (numerical) order
 * When modifying the number patterns in a new filter rule, the rule is now automatically saved when navigating back from it
 * Fixed a few bugs
-
-## Changes in version 1.2.1
-* Fixed NullPointerException from crashes report
-
-## Changes in version 1.2.2
-* restricted Android max version to 7.1 while fixing issues with Android 8.0
- 
