@@ -1,3 +1,6 @@
+## Changes in version 1.2.3
+* Fixed some issues with Android 8.0 (IllegalStateException)
+
 ## Changes in version 1.2.2
 * restricted Android max version to 7.1 while fixing issues with Android 8.0
  
